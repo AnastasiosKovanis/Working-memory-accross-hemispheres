@@ -25,6 +25,8 @@ This project explores a Neurosynth map based on 1,091 fMRI studies of working me
 
 I used Python 3.12 in a Conda environment called `fmri_project`. Keep both `.nii.gz` files in the same folder as the notebook. In VS Code, select the `fmri_project` kernel and click **Run All**.
 
+| [pull_request.webp](pull_request.webp) | Screenshot of the pull request submitted to another student |
+
 ## Python packages
 
 - Nilearn

@@ -33,3 +33,24 @@ I used Python 3.12 in a Conda environment called `fmri_project`. Keep both `.nii
 - Matplotlib
 - IPykernel
 - pathlib (included with Python)
+
+
+
+
+
+
+
+
+
+###############################
+####### Review by Nikolas!: 
+##### 
+### 
+## 
+# 
+Hey, great job on the project! i really like the passionate coding 
+  I specifically liked some details such as with setting additional if functions in case something goes wrong like with broken file paths Also in general, quite interesting to visualize differences between the hemispheres, i suppose in the future we will have learned (hopefully) many options of such type to visualize/analyse data in different aspects 
+  I can't say i found any major code-disrupting issues, maybe i would advise keeping it a bit more simple in some parts, like in the =! command personally i would just grab the first match directly. Some helpful but honestly too-minor additions would be to explain why choosing the specific coordinates, or picking a colormap a bit more strictly uniformal, although it still falls in a good level.
+However really good overall!
+# 
+#################################
